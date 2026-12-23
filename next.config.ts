@@ -1,115 +1,130 @@
 ﻿import type { NextConfig } from "next";
 
+// Túnel HTTPS do bot. O endereço muda se o túnel reiniciar no servidor: atualize aqui.
+const BOT_URL = 'https://guru-educated-simpsons-examinations.trycloudflare.com';
+
 const nextConfig: NextConfig = {
   async rewrites() {
     return [
       {
         source: '/painel',
-        destination: 'http://137.131.210.50:3000',
+        destination: BOT_URL,
       },
       {
         source: '/painel/:path*',
-        destination: 'http://137.131.210.50:3000/:path*',
+        destination: `${BOT_URL}/:path*`,
       },
       {
         source: '/style.css',
-        destination: 'http://137.131.210.50:3000/style.css',
+        destination: `${BOT_URL}/style.css`,
       },
       {
         source: '/app.js',
-        destination: 'http://137.131.210.50:3000/app.js',
+        destination: `${BOT_URL}/app.js`,
       },
       {
         source: '/api/deals',
-        destination: 'http://137.131.210.50:3000/api/deals',
+        destination: `${BOT_URL}/api/deals`,
       },
       {
         source: '/api/deals/:path*',
-        destination: 'http://137.131.210.50:3000/api/deals/:path*',
+        destination: `${BOT_URL}/api/deals/:path*`,
       },
       {
         source: '/api/status',
-        destination: 'http://137.131.210.50:3000/api/status',
+        destination: `${BOT_URL}/api/status`,
       },
       {
         source: '/api/whatsapp/:path*',
-        destination: 'http://137.131.210.50:3000/api/whatsapp/:path*',
+        destination: `${BOT_URL}/api/whatsapp/:path*`,
       },
       {
         source: '/api/groups/:path*',
-        destination: 'http://137.131.210.50:3000/api/groups/:path*',
+        destination: `${BOT_URL}/api/groups/:path*`,
       },
       {
         source: '/api/metrics/:path*',
-        destination: 'http://137.131.210.50:3000/api/metrics/:path*',
+        destination: `${BOT_URL}/api/metrics/:path*`,
       },
       {
         source: '/api/instagram/:path*',
-        destination: 'http://137.131.210.50:3000/api/instagram/:path*',
+        destination: `${BOT_URL}/api/instagram/:path*`,
       },
       {
         source: '/api/admin/:path*',
-        destination: 'http://137.131.210.50:3000/api/admin/:path*',
+        destination: `${BOT_URL}/api/admin/:path*`,
       },
       {
         source: '/api/commands/:path*',
-        destination: 'http://137.131.210.50:3000/api/commands/:path*',
+        destination: `${BOT_URL}/api/commands/:path*`,
       },
       {
         source: '/api/manual/:path*',
-        destination: 'http://137.131.210.50:3000/api/manual/:path*',
+        destination: `${BOT_URL}/api/manual/:path*`,
       },
       {
         source: '/api/backups/:path*',
-        destination: 'http://137.131.210.50:3000/api/backups/:path*',
+        destination: `${BOT_URL}/api/backups/:path*`,
       },
       {
         source: '/api/prices/:path*',
-        destination: 'http://137.131.210.50:3000/api/prices/:path*',
+        destination: `${BOT_URL}/api/prices/:path*`,
       },
       {
         source: '/api/price-history/:path*',
-        destination: 'http://137.131.210.50:3000/api/price-history/:path*',
+        destination: `${BOT_URL}/api/price-history/:path*`,
       },
       {
         source: '/api/settings',
-        destination: 'http://137.131.210.50:3000/api/settings',
+        destination: `${BOT_URL}/api/settings`,
       },
       {
         source: '/api/auth/:path*',
-        destination: 'http://137.131.210.50:3000/api/auth/:path*',
+        destination: `${BOT_URL}/api/auth/:path*`,
+      },
+      {
+        source: '/api/connections/:path*',
+        destination: `${BOT_URL}/api/connections/:path*`,
+      },
+      {
+        source: '/api/analytics/:path*',
+        destination: `${BOT_URL}/api/analytics/:path*`,
+      },
+      {
+        source: '/api/audit/:path*',
+        destination: `${BOT_URL}/api/audit/:path*`,
       },
       {
         source: '/api/niches',
-        destination: 'http://137.131.210.50:3000/api/niches',
+        destination: `${BOT_URL}/api/niches`,
       },
       {
         source: '/api/logs',
-        destination: 'http://137.131.210.50:3000/api/logs',
+        destination: `${BOT_URL}/api/logs`,
       },
       {
         source: '/api/history/:path*',
-        destination: 'http://137.131.210.50:3000/api/history/:path*',
+        destination: `${BOT_URL}/api/history/:path*`,
       },
       {
         source: '/api/coupons/:path*',
-        destination: 'http://137.131.210.50:3000/api/coupons/:path*',
+        destination: `${BOT_URL}/api/coupons/:path*`,
       },
       {
         source: '/api/alerts/:path*',
-        destination: 'http://137.131.210.50:3000/api/alerts/:path*',
+        destination: `${BOT_URL}/api/alerts/:path*`,
       },
       {
         source: '/api/shortener/:path*',
-        destination: 'http://137.131.210.50:3000/api/shortener/:path*',
+        destination: `${BOT_URL}/api/shortener/:path*`,
       },
       {
         source: '/api/trigger-cycle',
-        destination: 'http://137.131.210.50:3000/api/trigger-cycle',
+        destination: `${BOT_URL}/api/trigger-cycle`,
       },
       {
         source: '/temp_media/:path*',
-        destination: 'http://137.131.210.50:3000/temp_media/:path*',
+        destination: `${BOT_URL}/temp_media/:path*`,
       }
     ];
   },
