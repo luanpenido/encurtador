@@ -1,7 +1,7 @@
 ﻿import type { NextConfig } from "next";
 
-// Túnel HTTPS do bot. O endereço muda se o túnel reiniciar no servidor: atualize aqui.
-const BOT_URL = 'https://guru-educated-simpsons-examinations.trycloudflare.com';
+// Endereço HTTPS fixo do bot (Caddy no servidor, porta 443).
+const BOT_URL = 'https://137-131-210-50.sslip.io';
 
 const nextConfig: NextConfig = {
   async rewrites() {
